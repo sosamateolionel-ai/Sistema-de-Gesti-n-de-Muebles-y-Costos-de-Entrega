@@ -106,11 +106,6 @@ El sistema contempla cuatro tipos de muebles:
 - Programación orientada a objetos.
 - Arreglos y estructuras de control.
 
-## Ejecución
-
-<img width="520" height="718" alt="image" src="https://github.com/user-attachments/assets/2a385945-3589-4f0d-8c0a-1345ae3f2ba5" />
-<img width="393" height="323" alt="image" src="https://github.com/user-attachments/assets/96973a94-2821-497e-9e84-53894839bc18" />
-
 ## Objetivo del ejercicio
 
 Aplicar los conceptos de programación orientada a objetos mediante un sistema que utiliza herencia y polimorfismo para representar diferentes tipos de mobiliario, calculando sus costos de envío, ensamble y manipulación según sus características particulares.
@@ -130,11 +125,5 @@ SistemaGestionMuebles/
 
 ## Capturas de pantalla
 
-Agregar capturas de pantalla de la ejecución del programa en IntelliJ IDEA, mostrando:
-
-- Las fichas de los diferentes muebles.
-- Los costos de envío y ensamble.
-- La identificación de muebles que requieren manipulación especial.
-- El resumen final con el peso y el costo total de entrega.
-
-**Nombre sugerido para el repositorio:** `sistema-gestion-muebles`
+<img width="520" height="718" alt="image" src="https://github.com/user-attachments/assets/2a385945-3589-4f0d-8c0a-1345ae3f2ba5" />
+<img width="393" height="323" alt="image" src="https://github.com/user-attachments/assets/96973a94-2821-497e-9e84-53894839bc18" />
